@@ -1,6 +1,6 @@
 ### 1. What did you predict for Warmup.java, and what did it actually print?
 
-**My prediction:** I guessed 7 for `a`, `d` and `b`, and `Two` and `Three` for the `switch`. The `byte` line surprised me the most, because `b` printed -126 instead of 7.
+**My prediction:** I predicted that the `switch` would print `Two` and `Three`, and that was correct. The `byte` line surprised me the most, because `b` printed -126.
 
 **Actual output:**
 
